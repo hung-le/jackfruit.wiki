@@ -58,4 +58,4 @@ Once connected (check the status on the bottom right), you can select from a lis
 * Network - Ping loopback test server: the default value might need to be adjusted
     * The loopback test server IP could change so my default value might no longer valid
 * Process - Get process info (jack only): list process limited to matching "jack"
-* Process - Get process info (all): list all proccess
+* Process - Get process info (all): list all proccesses
