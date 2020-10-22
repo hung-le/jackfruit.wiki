@@ -30,5 +30,27 @@ This tool is my attempt to make that task simpler. The tool comes with a pre-mad
     * You should see an option to "Open" in the dialog
     * By default, jackfruit will be installed in the /Applications folder
 
+## Usage
+
+On starting, jackfruit will try to auto-login to your jacktrip device using jacktrip.local. If that fail, a login dialog will be presented where you can set the correct value for the hostname/ip.
+
+Once connected (check the status on the bottom right), you can select from a list of commands and run them.
+
+## Commands
+
+* Log - jacktrip: get log entries for jacktrip process
+* Log - jamulus: get log entries for jamulus process
+* Log - jack: get log entries for jack process
+* Log - jacktrip-agent: get log entries for jacktrip-agent process
+* Log - jacktrip-patches: : get log entries for jacktrip-patches process
+* Sound - Get Volumes: show current volumes
+* Sound - List Devices: list sound devices
+* Sound - List PCMs: list PCM's
+* Network - Get interface info
+* Network - Get routing info
+* Network - Ping gateway: specific to user network. User might need to adjust value of gateway IP (from above output)
+* Network - Ping loopback test server: the default value might need to be adjusted
+* Process - Get process info (jack only): list process limited to matching "jack"
+* Process - Get process info (all): list all proccess
 
 
