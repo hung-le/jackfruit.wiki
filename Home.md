@@ -39,10 +39,15 @@ Once connected (check the status on the bottom right), you can select from a lis
 ## Commands
 
 * Log - jacktrip: get log entries for jacktrip process
+    * Useful to check to see if there are any error on starting/stopping jacktrip
 * Log - jamulus: get log entries for jamulus process
+    * Useful to check to see if there are any error on starting/stopping jamulus
 * Log - jack: get log entries for jack process
+    * Useful to check to see if there are any error on starting/stopping jack
 * Log - jacktrip-agent: get log entries for jacktrip-agent process
+    * jacktrip-agent is the component that communicates with app.jacktrip.org
 * Log - jacktrip-patches: : get log entries for jacktrip-patches process
+    * jacktrip-patches is the component that patches up the running images if there is an update
 * Sound - Get Volumes: show current volumes
 * Sound - List Devices: list sound devices
 * Sound - List PCMs: list PCM's
