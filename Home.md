@@ -53,7 +53,9 @@ Once connected (check the status on the bottom right), you can select from a lis
 * Sound - List PCMs: list PCM's
 * Network - Get interface info
 * Network - Get routing info
+    * The output of this will the the input for the next command (ping gateway)
 * Network - Ping gateway: specific to user network. User might need to adjust value of gateway IP (from above output)
 * Network - Ping loopback test server: the default value might need to be adjusted
+    * The loopback test server IP could change so my default value might no longer valid
 * Process - Get process info (jack only): list process limited to matching "jack"
 * Process - Get process info (all): list all proccess
