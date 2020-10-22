@@ -19,14 +19,16 @@ This tool is my attempt to make that task simpler. The tool comes with a pre-mad
 ## Download
 
 * Download from the [Releases](https://github.com/hung-le/jackfruit/releases) page. Currently only Mac version is available. PC and UNIX version will be available soon (just a matter of packaging them).
+    * You might need to expand the "Assets" bullet point to see the list of files.
     * The mac version is the file ends with .pkg (for example: jackfruit-1.0.pkg)
 
 ## Install
 
 * For Mac: you will likely get a warning when you tries to open the *.pkg file. This is due to the fact the *.pkg file is not signed by Apple. To get around that
-    * Select the *.pkg file
-    * Bring up the pop up menu. 
+    * Control-click file *.pkg
     * Choose "Open"
     * You should see an option to "Open" in the dialog
+    * By default, jackfruit will be installed in the /Applications folder
+
 
 
