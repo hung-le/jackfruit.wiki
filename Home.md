@@ -1,4 +1,4 @@
-Welcome to the jackfruit wiki!
+# Welcome to the jackfruit wiki!
 
 jackfruit is an SSL client of the [Virtual Studio Raspberry Pi](https://jacktrip.zendesk.com/hc/en-us/articles/360055205313-Virtual-Studio-Image-for-Raspberry-Pi).
 
@@ -16,5 +16,17 @@ This tool is my attempt to make that task simpler. The tool comes with a pre-mad
 
 ![image-001.png](https://github.com/hung-le/jackfruit/blob/main/wiki/resources/image-001.png)
 
+## Download
+
+* Download from the [Releases](https://github.com/hung-le/jackfruit/releases) page. Currently only Mac version is available. PC and UNIX version will be available soon (just a matter of packaging them).
+    * The mac version is the file ends with .pkg (for example: jackfruit-1.0.pkg)
+
+## Install
+
+* For Mac: you will likely get a warning when you tries to open the *.pkg file. This is due to the fact the *.pkg file is not signed by Apple. To get around that
+    * Select the *.pkg file
+    * Bring up the pop up menu. 
+    * Choose "Open"
+    * You should see an option to "Open" in the dialog
 
 
