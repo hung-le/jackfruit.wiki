@@ -14,6 +14,7 @@ This tool is my attempt to make that task simpler. The tool comes with a pre-mad
 * select a command from a list, 
 * and run command.
 
+![image-001.png](https://github.com/hung-le/jackfruit/blob/main/wiki/resources/image-001.png)
 
 
 
