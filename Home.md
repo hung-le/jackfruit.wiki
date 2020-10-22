@@ -24,7 +24,7 @@ This tool is my attempt to make that task simpler. The tool comes with a pre-mad
 
 ## Install
 
-* For Mac: you will likely get a warning when you tries to open the *.pkg file. This is due to the fact the *.pkg file is not signed by Apple. To get around that
+* For Mac: you will likely get a warning when you try to open the *.pkg file. This is due to the fact the *.pkg file is not signed by Apple. To get around that
     * Control-click file *.pkg
     * Choose "Open"
     * You should see an option to "Open" in the dialog
