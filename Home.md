@@ -4,7 +4,7 @@ jackfruit is an SSH client for the [Virtual Studio Raspberry Pi](https://jacktri
 
 I am a parent volunteer for my children youth choir [Cantabile](https://cantabile.org/). Currently Cantabile is beta testing the excellent low-latency audio device from [Jacktrip Foundation](https://jacktrip.org/). As part of my interaction with our singers to help them with technical issue, there are occasion when I need to ask them to check on the status of the Raspberry Pi box (for example: checking a ping value from the box to the local gateway ...). I've found that asking our singers to
 
-* install an SSL client, 
+* install an SSH client, 
 * then login, 
 * then type various UNIX commands was a tall task and error prone. 
 
@@ -20,7 +20,8 @@ This tool is my attempt to make that task simpler. The tool comes with a pre-mad
 
 * Download from the [Releases](https://github.com/hung-le/jackfruit/releases) page. Currently only Mac version is available. PC and UNIX version will be available soon (just a matter of packaging them).
     * You might need to expand the "Assets" bullet point to see the list of files.
-    * The mac version is the file ends with .pkg (for example: jackfruit-1.0.pkg)
+    * The mac version is the file ends with .pkg
+    * The PC version is the file ends with *.msi
 
 ## Install
 
@@ -29,6 +30,12 @@ This tool is my attempt to make that task simpler. The tool comes with a pre-mad
     * Choose "Open"
     * You should see an option to "Open" in the dialog
     * By default, jackfruit will be installed in the /Applications folder
+* For PC: you will likely get warning  when you try to open the *.msi file. This is due to the fact the *.msi file is not signed by Microsoft. 
+    * When you receive the warning message, don’t click on the ‘Don’t run’ option.
+    * Instead, click on the More info link, displayed beneath the warning message.
+    * Now, a new prompt will be displayed.
+    * Click on Run anyway.
+    * After the installer is completed, click on the "jackfruit" icon on your desktop to start.
 
 ## Usage
 
