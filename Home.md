@@ -2,7 +2,7 @@
 
 jackfruit is an SSH client for the [Virtual Studio Raspberry Pi](https://jacktrip.zendesk.com/hc/en-us/articles/360055205313-Virtual-Studio-Image-for-Raspberry-Pi).
 
-I am a parent volunteer for my children youth choir [Cantabile](https://cantabile.org/). Currently Cantabile is beta testing the excellent low-latency audio device from [Jacktrip Foundation](https://jacktrip.org/). As part of my interaction with our singers to help them with technical issue, there are occasion when I need to ask them to check on the status of the Raspberry Pi box (for example: checking a ping value from the box to the local gateway ...). I've found that asking our singers to
+I am a parent volunteer for my children youth choir [Cantabile](https://cantabile.org/). Currently Cantabile is beta testing the excellent low-latency audio device from [Jacktrip Foundation](https://jacktrip.org/). As part of my interaction with our singers to help them with technical issues, there are occasions when I need to ask them to check on the status of the Raspberry Pi box (for example: checking a ping value from the box to the local gateway ...). I've found that asking our singers to
 
 * install an SSH client, 
 * then login, 
