@@ -43,29 +43,39 @@ On starting, jackfruit will try to auto-login to your jacktrip device using jack
 
 Once connected (check the status on the bottom right), you can select from a list of commands and run them.
 
-## Commands
+## Common use case
 
-* Log - jacktrip: get log entries for jacktrip process
-    * Useful to check to see if there are any error on starting/stopping jacktrip
-* Log - jamulus: get log entries for jamulus process
-    * Useful to check to see if there are any error on starting/stopping jamulus
-* Log - jack: get log entries for jack process
-    * Useful to check to see if there are any error on starting/stopping jack
-* Log - jacktrip-agent: get log entries for jacktrip-agent process
-    * jacktrip-agent is the component that communicates with app.jacktrip.org
-* Log - jacktrip-patches: : get log entries for jacktrip-patches process
-    * jacktrip-patches is the component that patches up the running images if there is an update
-* Sound - Get Volumes: show current volumes
-* Sound - List Devices: list sound devices
-* Sound - List PCMs: list PCM's
-* Network - Get interface info
-* Network - Get routing info
-    * The output of this will the input for the next command (ping gateway)
-* Network - Ping gateway: specific to user network. User might need to adjust value of gateway IP (from above output)
-* Network - Ping loopback test server: the default value might need to be adjusted
-    * The loopback test server IP could change so my default value might no longer valid
-* Process - Get process info (jack only): list process limited to matching "jack"
-* Process - Get process info (all): list all processes
+### Get IP address and MAC address
+
+* Command: 'Network - Get interface info'. This command will print out the device network interface info.
+
+### Get sound card info
+
+* Command: 'Sound - List Devices'. This command will list the playback device(s)
+
+### Check headphones
+
+* Command: 'Sound - Headphones Test (local)'. This command will play sound for left ear and right ear (3 times). The sound is generated locally so no network/server is involved. Useful to verify that the headphones is working correctly.
+
+### Check microphone 
+
+* Command: 'Sound - Test microphone'. This command will record a 10 second clip. This recording is done locally so no network/server is involved. Useful to verify that the microphone is working correctly.
+
+### Check playing back
+
+* Command: 'Sound - Test playback'. This command will play back the audio recording made by previous step to verify that the recording was done correctly.
+
+### Get gateway info
+
+* Command: 'Network - Get routing info'. This command will print out the routing information which includes the local gateway. You can use the gateway IP for the next command.
+
+### Check ping value to local gateway
+
+* Command: 'Network - Ping gateway'. This command will ping the local gateway. You can use this to verify that your network cable is performing correctly.
+
+### Check to see if your firewall allow TCP connection to port 4464
+
+* Command: 'Network - Check TCP port 4464'. This command will attempt to make a outbound TCP connection to the loopback test server. You can use this to see if your firewall is allowing (or blocking) outbound connection to port 4464. Note that the IP address provided might be stale/invalid.
 
 ## See also
 
