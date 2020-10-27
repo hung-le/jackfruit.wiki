@@ -8,7 +8,7 @@ I am a parent volunteer for my children youth choir [Cantabile](https://cantabil
 * then login, 
 * then type various UNIX commands was a tall task and error prone. 
 
-This tool is my attempt to make that task simpler. The tool comes with a pre-made set of commands, singer just need
+This tool is my attempt to make that task simpler. You can think if jackfruit as a diagnostic tool that let you query your jacktrip device for information. The tool comes with a pre-made set of commands, you just need
 
 * to install, 
 * select a command from a list, 
