@@ -36,6 +36,7 @@ This tool is my attempt to make that task simpler. You can think if jackfruit as
     * Now, a new prompt will be displayed.
     * Click on Run anyway.
     * After the installer is completed, click on the "jackfruit" icon on your desktop to start.
+* For Linux: install using the *.rpm file. To start, run /opt/jackfruit/bin/jackfruit
 
 ## Usage
 
