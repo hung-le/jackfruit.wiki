@@ -18,10 +18,12 @@ This tool is my attempt to make that task simpler. You can think if jackfruit as
 
 ## Download
 
-* Download from the [Releases](https://github.com/hung-le/jackfruit/releases) page. Currently Mac and PC versions are available. UNIX version will be available soon (just a matter of packaging them).
+* Download from the [Releases](https://github.com/hung-le/jackfruit/releases) page.
     * You might need to expand the "Assets" bullet point to see the list of files.
     * The mac version is the file ends with .pkg
     * The PC version is the file ends with *.msi
+    * The Linux version is the file ends with *.rpm
+    * If you already have Java installed, you can just download the *.jar version.
 
 ## Install
 
