@@ -84,5 +84,6 @@ Once connected (check the status on the bottom right), you can select from a lis
 
 Technical support docs for Cantabile choir
 
+* jackfruit [help page](https://jacktrip.zendesk.com/hc/en-us/articles/360056952934-jackfruit-an-SSH-client-for-the-Virtual-Studio-Raspberry-Pi) at Jacktrip
 * My collection of notes for [Jacktrip](https://bitbucket.org/hle999-team/jacktrip-doc/wiki/Home)
 * My collection of notes for [Jamulus](https://bitbucket.org/hle999hle/jamulus-doc/wiki/Home)
